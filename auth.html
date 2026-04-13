@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+
+    <div class="auth-form">
+     <form action="" id="auth-form">
+        <div class="form-group">
+            <label for="user-name">Введите имя</label>
+            <input type="text" name="user-name" id="user-name" class="nao" placeholder="Введите логин">
+            <div class="error" id="nameError"></div>
+        </div>
+        <div class="form-group">
+            <label for="user-password">Введите пароль</label>
+            <input type="password" name="user-password" id="user-password" class="nao" placeholder="Введите пароль">
+            <div class="error" id="passwordError"></div>
+        </div> 
+        <div class="form-group remember-me">
+            <label for="accept">Запомнить меня</label>
+            <input type="checkbox" name="accept" id="accept"> 
+        </div>
+        <div class="form-group">
+            <button type="submit" id="submit" disabled>Войти</button>
+        </div> 
+     </form>
+
+       <a href="index.html"><img src="imgmain/close-mini-1522-svgrepo-com.svg" alt="#" id="close"></a>
+    </div>
+
+
+
+    <script src="validateForm.js"></script>
+</body>
+</html>

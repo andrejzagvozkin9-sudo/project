@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="db.js"></script>
+</head>
+<body>
+    <header>
+      <nav class="header-menu">
+        <a href="#" class="we-there">Главная</a>
+        <a href="#">Для дома</a> 
+        <a href="srav.html">Сравнить</a>
+        <a href="#">Премиальное</a>
+        <a href="#">Спорт</a>
+       
+      </nav>
+      <a href="auth.html" id="profile" class=""><img src="imgmain/profile-user-account-svgrepo-com.svg" alt=""></a>
+      <button id="leave">Выйти</button>
+    </header>
+    <main>
+     <div class="banner">
+        <div class="slider">
+            <div class="slide" id="main-banner">
+                <div class="banner-content">
+                    <div class="banner-text">
+                        <p>Лучшее предложение!</p>
+                        <h2 class="smarty">Умные часы.</h2>
+                        <p>Скидка до 80%</p>
+                    </div>
+                    <div class="sale-time">
+                        <div  class="timer" id="timer">60:00</div>
+                        <p> До конца акции</p>
+                    </div>
+                </div>
+                <div class="banner-img"><img src="imgmain/banner-no-bg-preview (carve.photos).png" alt=""></div>
+            </div>
+            <div class="slide" id="video-banner">
+                <video src="imgmain/banner.mp4" muted loop  autoplay    ></video>  
+            </div>
+        </div>
+        <button class="slider-btn prev">❮</button>
+        <button class="slider-btn next">❯</button>
+     </div>
+     <section class="smartphone">
+      <h2 class="phonedeal">Забирай лучшее предложение</h2>
+      <div class="checkvitrin">
+        <div class="product-card">
+            <div class="product-img">
+                <img src="" alt="">
+            </div>
+            <div class="product-info">
+                <h3></h3> <p></p> <p class="discount"></p>
+            </div>
+        </div>
+                <div class="product-card">
+            <div class="product-img">
+                <img src="" alt="">
+            </div>
+            <div class="product-info">
+                <h3></h3> <p></p> <p class="discount"></p>
+            </div>
+        </div>
+                <div class="product-card">
+            <div class="product-img">
+                <img src="" alt="">
+            </div>
+            <div class="product-info">
+                <h3></h3> <p></p> <p class="discount"></p>
+            </div>
+        </div>
+                <div class="product-card">
+            <div class="product-img">
+                <img src="" alt="">
+            </div>
+            <div class="product-info">
+                <h3></h3> <p></p> <p class="discount"></p>
+            </div>
+        </div>
+      </div>
+     </section>
+     <section class="categories">
+        <h2>Магазин по категориям</h2>
+      <div class="checkvitrin">
+        <div class="categories-card">
+            <div class="categories-img">
+                <img src="imgmain/categories1..webp" alt="">
+            </div>
+            <div class="categories-info"><h3>Мебель</h3></div>
+        </div>
+                <div class="categories-card">
+            <div class="categories-img">
+                <img src="imgmain/categories2.webp" alt="">
+            </div>
+            <div class="categories-info"><h3>Электроника</h3></div>
+        </div>
+                <div class="categories-card">
+            <div class="categories-img">
+                <img src="imgmain/categories3.webp" alt="">
+            </div>
+            <div class="categories-info"><h3>Декор</h3></div>
+        </div>
+                <div class="categories-card">
+            <div class="categories-img">
+                <img src="imgmain/categories4.png" alt="">
+            </div>
+            <div class="categories-info"><h3>Телефоны</h3></div>
+        </div>
+      </div>
+     </section>
+     <section class="daily-product">
+        <h2>Ежедневное питание</h2>
+        <div class="checkvitrin">
+            <div class="daily-product-card">
+                <div class="daily-product-img">
+                    <img src="imgmain/product1.jpg" alt="">
+                </div>
+                <div class="daily-product-info"><h2>Молоко</h2><p>Скидка до 50%</p></div>
+            </div>
+                        <div class="daily-product-card">
+                <div class="daily-product-img">
+                    <img src="imgmain/product2.webp" alt="">
+                </div>
+                <div class="daily-product-info"><h2>Хлеб</h2><p>Скидка до 50%</p></div>
+            </div>
+                        <div class="daily-product-card">
+                <div class="daily-product-img">
+                    <img src="imgmain/product3.webp" alt="">
+                </div>
+                <div class="daily-product-info"><h2>Сметана</h2><p>Скидка до 50%</p></div>
+            </div>
+                        <div class="daily-product-card">
+                <div class="daily-product-img">
+                    <img src="imgmain/product4.webp" alt="">
+                </div>
+                <div class="daily-product-info"><h2>Пельмени</h2><p>Скидка до 50%</p></div>
+            </div>
+        </div>
+     </section>
+    </main>
+    <footer>
+       <div class="footer-content">
+            <h2>MegaMart</h2> 
+            <div class="support">
+                <h3 class="contact">Свяжитесь с нами</h3>
+                <p class="what"><object data="imgmain/whatsapp-svgrepo-com.svg" type="image/svg+xml" width="30" height="30"></object>     Whatsapp - 8 999 777 66 55</p>
+               <p class="phonen"><object data="imgmain/phone-square-svgrepo-com.svg" type="image/svg+xml" width="30" height="30"></object>     Phone number - 8 666 666 45 32</p>
+                <p>mail - megamart@mail.ru</p>
+            </div>
+            <div class="popular-categories">
+                <h3 class="most-categories">Лучшие категории</h3>
+                <ul class="per">
+                    <li><a href="">Питание</a></li>
+                    <li><a href="">Детские игрушки</a></li>
+                    <li><a href="">Электроника</a></li>
+                    <li><a href="">Мебель</a></li>
+                </ul>
+            </div>
+            <div class="service">
+                <h3>Сервис</h3>
+                <ul class="per2">
+                    <li><a href="us.html">О нас</a></li>
+                    <li><a href="">FAQ</a></li>
+                    <li><a href="">Политика конфиденциальности</a></li>
+                    <li><a href="">Пользовательское соглашение</a></li>
+                </ul>
+            </div>
+       </div>
+       <div class="copy"><p>&copy;Все права защищены</p></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
